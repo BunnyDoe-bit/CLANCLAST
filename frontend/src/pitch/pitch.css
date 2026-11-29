@@ -224,7 +224,7 @@ html, body { margin: 0; height: 100%; background: #041c19; overflow: hidden; }
 .cc-site.deck .rev.hot { background: var(--deep); border-color: var(--deep); }
 .cc-site.deck .rev.hot h3 { color: #fff; } .cc-site.deck .rev.hot p { color: #c3d6cd; } .cc-site.deck .rev.hot .rev-n { color: #8dd4ca; }
 .cc-site.deck .rev.hot small { background: #2c8176; color: #fff; }
-.cc-site.deck .model-foot { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 16px; margin-top: 18px; }
+.cc-site.deck .model-foot { display: grid; grid-template-columns: 2.2fr 1fr; gap: 16px; margin-top: 18px; }
 .cc-site.deck .mf { padding: 22px 24px; border-radius: 20px; background: rgba(255, 255, 255, .6); border: 1px solid var(--line); height: 100%; }
 .cc-site.deck .mf b { display: block; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-bottom: 8px; }
 .cc-site.deck .mf span { font-size: 17px; line-height: 1.5; color: var(--deep); }
@@ -422,3 +422,8 @@ html.printing, html.printing body { overflow: visible; background: #041c19; heig
 .cc-site.deck .ask-stage li { font-size: 21px; } .cc-site.deck .gate { font-size: 18px; }
 .cc-site.deck .ask-small { font-size: 16px !important; } .cc-site.deck .ask-cta span { font-size: 21px; }
 .cc-site.deck .file small { font-family: var(--font-body); font-weight: 600; }
+
+/* business model: public sector band */
+.cc-site.deck .mf.public-mf { background: var(--mint); border-color: #cfe5df; }
+.cc-site.deck .rev { min-height: 362px; height: 100%; }
+.cc-site.deck .rev p { padding-bottom: 40px; }

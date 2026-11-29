@@ -288,20 +288,19 @@ const Model = (
       </div>
       <div className="rev-grid">
         {[
-          ["01", "Onboarding & clean-up", "Facilities, EHR vendors, implementers", "First: early cash"],
-          ["02", "Annual connection fee", "Every participant, tiered by size", "As each one connects"],
-          ["03", "Per-check fee", "Match · consent · verify, paid by whoever asks", "Grows with the network"],
-          ["04", "Public-sector contract", "Province or national programme, at cost", "Builds the network’s base"],
+          ["01", "Connection fee", "Annual, tiered by size: a hospital group pays more than a single pharmacy.", "Predictable, recurring"],
+          ["02", "Transaction fees", "Whoever asks pays, per match, consent or verification request.", "Grows as participants join"],
+          ["03", "Onboarding & integration", "Building connectors; cleaning duplicates before a system migration.", "One-off · early cash"],
+          ["04", "Data-quality reports", "Each participant sees its own data quality. Beyond that, only aggregate, anonymised insights.", "Never patient data"],
         ].map(([n, t, w, when], i) => (
           <Rv d={260 + i * 100} key={n}>
-            <div className={`rev ${i === 2 ? "hot" : ""}`}><span className="rev-n">{n}</span><h3>{t}</h3><p>{w}</p><small>{when}</small></div>
+            <div className={`rev ${i === 1 ? "hot" : ""}`}><span className="rev-n">{n}</span><h3>{t}</h3><p>{w}</p><small>{when}</small></div>
           </Rv>
         ))}
       </div>
       <div className="model-foot">
-        <Rv d={700}><div className="mf"><b>Who pays first</b><span>Schemes and private hospitals: duplicates cost them money today.</span></div></Rv>
-        <Rv d={780}><div className="mf"><b>Go-to-market</b><span>Standards → one Nelson Mandela Bay facility → paying participants → SADC.</span></div></Rv>
-        <Rv d={860}><div className="mf never-mf"><b>Never</b><span>Charging patients or selling their data. Prices are tested before any are quoted.</span></div></Rv>
+        <Rv d={700}><div className="mf public-mf"><b>05 · Public sector: the foundation</b><span>Government facilities connect at cost or through a provincial contract. HPRS is where most South Africans already are, so the money comes from private participants who want to reach those patients.</span></div></Rv>
+        <Rv d={820}><div className="mf never-mf"><b>Never</b><span>Charging patients or selling their data. Prices are tested before any are quoted.</span></div></Rv>
       </div>
     </div>
   </section>
@@ -424,7 +423,7 @@ const QA = (eyebrow: string, title: ReactNode, rows: [string, string][], note?: 
 export const SLIDES: Slide[] = [
   { id: "home", title: "The question", seconds: 15, tone: "dark", body: Hero,
     notes: "What if one of the barriers to healthcare isn't the treatment itself, but the system's inability to recognise the patient in front of it? [Pause.] Meet Thandi. She has been to a clinic, a hospital and casualty, and the health system now thinks she is three different people." },
-  { id: "problem", nav: "problem", title: "The problem", seconds: 25, tone: "light", body: Problem,
+  { id: "problem", nav: "problem", title: "The problem", seconds: 23, tone: "light", body: Problem,
     notes: "When an ID is missing or a name is spelled differently, each system registers her as someone new: Thandi, Thandiwe, T. Mokoena. One person, three files, none complete. The Department of Health itself found over 437,000 patients under one ID with different names; in the Western Cape about one in ten new registrations was a probable duplicate. And it isn't careless staff. It's good choices, like working offline and treating everyone, with nothing to reconcile the records afterwards. [Confirm the exact wording of the 437,342 figure in the NDoH 2025 book.]" },
   { id: "solution", nav: "solution", title: "The solution", seconds: 20, tone: "dark", body: Solution,
     notes: "Every existing system covers part of the picture: HPRS is public only, the national exchange has no consent service, hospital groups and schemes see only their own people. The private sector's own exchange, CareConnect, closed because competitors owned it. CLANCLAST is the neutral switch. Every organisation connects once and keeps its own records. The switch answers three questions: is this the same patient, may I see her history, and is this record real. And the patient decides, on any phone." },
@@ -432,10 +431,10 @@ export const SLIDES: Slide[] = [
     notes: "This is the working product, not a mockup. Riverside's register has Thandi three times. The engine shows its evidence, and a person confirms: three files, one Thandi. The hospital asks for her history; the request lands on her phone and she allows it. Then the network goes down, and another desk still verifies her summary is genuine. [The chapters play one after another, about 34 seconds in all. Space pauses.]" },
   { id: "why", nav: "why", title: "What's new", seconds: 15, tone: "light", body: Why,
     notes: "Matching patients isn't new. A neutral, patient-controlled bridge across all of South Africa's systems is. We recognise, we don't store; we suggest, we never merge; and we're built for South African records, without ID numbers and with offline capture. Because a wrong match can kill someone, safety comes first: ID-to-birth-date checks, group conflict rules, a twin rule, and no biometrics. It's hard to copy because an incumbent can never be neutral." },
-  { id: "market", nav: "market", title: "Market and why now", seconds: 15, tone: "light", body: Market,
+  { id: "market", nav: "market", title: "Market and why now", seconds: 13, tone: "light", body: Market,
     notes: "The demand has already been paid for: hospital groups and schemes put over 100 million rand into CareConnect and reached 5 million patients, before it closed because it was owned by competitors. Now HPRS is in over 3,200 facilities, the national exchange is onboarding partners, and POPIA's health regulations took effect this March. Who connects: 3,474 public clinics, 329 public hospitals, 200 private hospitals, about 70 schemes." },
-  { id: "model", nav: "model", title: "Business model", seconds: 12, tone: "light", body: Model,
-    notes: "We earn like a bank switch: organisations pay to connect and pay a small fee per check: match, consent, verify. Patients never pay, and we never sell data. Schemes and private hospitals pay first, because duplicates cost them money today. Prices will be tested with the first participants." },
+  { id: "model", nav: "model", title: "Business model", seconds: 16, tone: "light", body: Model,
+    notes: "We earn like a bank switch. Every participant pays an annual connection fee, tiered by size. Whoever asks pays a small fee per match, consent or verification, so income grows as the network grows. Onboarding and integration bring early cash, and each participant can buy reports on its own data quality. Government facilities connect at cost: HPRS is where most South Africans already are, and private participants pay to reach them. Patients never pay, and we never sell their data." },
   { id: "impact", nav: "impact", title: "Impact", seconds: 13, tone: "light", body: Impact,
     notes: "Every patient we connect is one less family forced to prove, again and again, who their loved one is. Our target is two million patients by 2031. It serves universal health coverage, legal identity for all, and works offline, through load-shedding, on a basic phone." },
   { id: "team", nav: "team", title: "Team and progress", seconds: 15, tone: "light", body: Team,
