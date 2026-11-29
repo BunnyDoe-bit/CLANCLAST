@@ -302,6 +302,14 @@ const Model = (
         <Rv d={700}><div className="mf public-mf"><b>05 · Public sector: the foundation</b><span>Government facilities connect at cost or through a provincial contract. HPRS is where most South Africans already are, so the money comes from private participants who want to reach those patients.</span></div></Rv>
         <Rv d={820}><div className="mf never-mf"><b>Never</b><span>Charging patients or selling their data. Prices are tested before any are quoted.</span></div></Rv>
       </div>
+      <Rv d={940}>
+        <div className="first-row">
+          <b>Who pays first</b>
+          <div><strong>A public facility</strong><span>reconciles its offline records with HPRS. No other participant needed.</span></div>
+          <div><strong>A medical scheme</strong><span>matches its own members across the claims it already receives, and finds duplicates.</span></div>
+          <div className="then"><span>That value pays for the first connections. <em>Each new participant makes the network worth more.</em></span></div>
+        </div>
+      </Rv>
     </div>
   </section>
 );
@@ -429,15 +437,15 @@ export const SLIDES: Slide[] = [
     notes: "Every existing system covers part of the picture: HPRS is public only, the national exchange has no consent service, hospital groups and schemes see only their own people. The private sector's own exchange, CareConnect, closed because competitors owned it. CLANCLAST is the neutral switch. Every organisation connects once and keeps its own records. The switch answers three questions: is this the same patient, may I see her history, and is this record real. And the patient decides, on any phone." },
   { id: "demo", nav: "demo", title: "Live demo", seconds: 35, tone: "dark", body: Demo,
     notes: "This is the working product, not a mockup. Riverside's register has Thandi three times. The engine shows its evidence, and a person confirms: three files, one Thandi. The hospital asks for her history; the request lands on her phone and she allows it. Then the network goes down, and another desk still verifies her summary is genuine. [The chapters play one after another, about 34 seconds in all. Space pauses.]" },
-  { id: "why", nav: "why", title: "What's new", seconds: 15, tone: "light", body: Why,
+  { id: "why", nav: "why", title: "What's new", seconds: 13, tone: "light", body: Why,
     notes: "Matching patients isn't new. A neutral, patient-controlled bridge across all of South Africa's systems is. We recognise, we don't store; we suggest, we never merge; and we're built for South African records, without ID numbers and with offline capture. Because a wrong match can kill someone, safety comes first: ID-to-birth-date checks, group conflict rules, a twin rule, and no biometrics. It's hard to copy because an incumbent can never be neutral." },
   { id: "market", nav: "market", title: "Market and why now", seconds: 13, tone: "light", body: Market,
     notes: "The demand has already been paid for: hospital groups and schemes put over 100 million rand into CareConnect and reached 5 million patients, before it closed because it was owned by competitors. Now HPRS is in over 3,200 facilities, the national exchange is onboarding partners, and POPIA's health regulations took effect this March. Who connects: 3,474 public clinics, 329 public hospitals, 200 private hospitals, about 70 schemes." },
-  { id: "model", nav: "model", title: "Business model", seconds: 16, tone: "light", body: Model,
-    notes: "We earn like a bank switch. Every participant pays an annual connection fee, tiered by size. Whoever asks pays a small fee per match, consent or verification, so income grows as the network grows. Onboarding and integration bring early cash, and each participant can buy reports on its own data quality. Government facilities connect at cost: HPRS is where most South Africans already are, and private participants pay to reach them. Patients never pay, and we never sell their data." },
+  { id: "model", nav: "model", title: "Business model", seconds: 20, tone: "light", body: Model,
+    notes: "We earn like a bank switch. Every participant pays an annual connection fee, tiered by size. Whoever asks pays a small fee per match, consent or verification, so income grows as the network grows. Onboarding and integration bring early cash, and each participant can buy reports on its own data quality. Government facilities connect at cost: HPRS is where most South Africans already are, and private participants pay to reach them. Patients never pay, and we never sell their data. A switch with one participant is useless, so who joins first? The first participants get value on their own. A public facility reconciles its offline records with HPRS, with no one else connected. A medical scheme matches its own members across the claims it already receives and finds duplicates. That value pays for the first connections, and each new participant makes the network worth more." },
   { id: "impact", nav: "impact", title: "Impact", seconds: 13, tone: "light", body: Impact,
     notes: "Every patient we connect is one less family forced to prove, again and again, who their loved one is. Our target is two million patients by 2031. It serves universal health coverage, legal identity for all, and works offline, through load-shedding, on a basic phone." },
-  { id: "team", nav: "team", title: "Team and progress", seconds: 15, tone: "light", body: Team,
+  { id: "team", nav: "team", title: "Team and progress", seconds: 13, tone: "light", body: Team,
     notes: "With no funding we've built three working products, a 14,994-record South African benchmark full of look-alike traps, and we've lodged our connection request with the national exchange. We hold ourselves to a 99% precision target before we claim any accuracy result. We're three computing students: cyber security and computer science. We shipped before raising a cent, and we're adding what we lack: an experienced doctor challenged our plan, we're talking to the Batsamayi founder about technical leadership, and Propella is mentoring us. [Add one sentence, in your own words, on why this matters to you.] [Confirm surname for all materials: Tlabela or Mamoloto; and name order for Nathaniel Tsumbe.]" },
   { id: "ask", nav: "ask", title: "The ask", seconds: 15, tone: "dark", body: Ask,
     notes: "We're asking for R900,000 over 16 months, released in three stages, each unlocked only by evidence: validate, then secure and comply, then prove it in one Nelson Mandela Bay facility. Your money moves with evidence, not promises. No patient should be a stranger to their own healthcare system. Thank you." },

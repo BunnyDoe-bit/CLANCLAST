@@ -425,5 +425,13 @@ html.printing, html.printing body { overflow: visible; background: #041c19; heig
 
 /* business model: public sector band */
 .cc-site.deck .mf.public-mf { background: var(--mint); border-color: #cfe5df; }
-.cc-site.deck .rev { min-height: 362px; height: 100%; }
+.cc-site.deck .rev { min-height: 330px; height: 100%; padding: 26px 30px; }
+.cc-site.deck .rev h3 { margin: 12px 0 8px; }
+.cc-site.deck .pg-model .model-head { margin-bottom: 28px; }
 .cc-site.deck .rev p { padding-bottom: 40px; }
+.cc-site.deck .first-row { display: grid; grid-template-columns: 170px 1fr 1fr 1.15fr; gap: 26px; align-items: center; margin-top: 16px; padding: 20px 26px; border-radius: 20px; background: var(--deep); color: #fff; }
+.cc-site.deck .first-row b { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #8dd4ca; line-height: 1.4; }
+.cc-site.deck .first-row strong { display: block; font: 800 22px var(--font-display); letter-spacing: -.02em; color: #fff; margin-bottom: 4px; }
+.cc-site.deck .first-row span { font-size: 19px; line-height: 1.45; color: #c3d6cd; }
+.cc-site.deck .first-row .then { padding-left: 24px; border-left: 2px solid #2c8176; }
+.cc-site.deck .first-row .then span { color: #fff; } .cc-site.deck .first-row .then em { font-style: normal; color: #8dd4ca; }
